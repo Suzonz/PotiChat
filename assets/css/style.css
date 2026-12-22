@@ -206,3 +206,39 @@ footer p {
         left: 10px;
     }
 }
+
+
+/* Petit écran peu haut (jeu ouvert dans une fenêtre du portfolio) :
+   tout est resserré pour que les scores ne cachent pas les boutons */
+@media (max-width: 600px) and (max-height: 700px) {
+    #game {
+        margin-top: 40px;
+    }
+
+    #story {
+        min-height: 0;
+        font-size: 24px;
+    }
+
+    #choices {
+        margin-top: 12px;
+    }
+
+    #choices > .choice-btn {
+        font-size: 20px;
+        padding: 11px 15px;
+    }
+
+    .continue-btn {
+        font-size: 26px;
+        padding: 16px 0;
+        top: 62%;
+    }
+
+    #stats {
+        margin: 0;
+        padding: 8px;
+        font-size: 18px;
+        box-sizing: border-box;
+    }
+}

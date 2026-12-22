@@ -2,7 +2,8 @@ let hooman = 100;
 let cat = 0;
 let statsHaveBeenShown = false;
 
-window.onload = function() {
+// Dès que la page est prête, sans attendre le téléchargement de la musique (7 Mo)
+document.addEventListener('DOMContentLoaded', () => {
     const music = document.getElementById('bg-music');
     music.volume = 0.3;
     music.play().catch(() => {
@@ -17,7 +18,7 @@ window.onload = function() {
     };
 
     startGame();
-};
+});
 
 // Joué dans le portfolio de Suzon : quand son son est coupé, la musique se tait aussi
 window.addEventListener('message', e => {
